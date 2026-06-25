@@ -1,0 +1,12 @@
+services:
+  yocto:
+    build:
+      context: ../
+      dockerfile: ./docker/Dockerfile
+      args:
+        - GID
+        - UID
+
+    tty: true
+    volumes:
+      - ../:/home/yocto
